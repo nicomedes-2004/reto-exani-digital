@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reto EXANI Digital</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+
+<div id="menu">
+
+<h1>🎮 Reto EXANI Digital</h1>
+<h2>EduReto MX</h2>
+<p>“Prepárate hoy, triunfa mañana”</p>
+
+<input id="nombre" placeholder="Nombre del jugador">
+
+<button onclick="iniciar()">JUGAR</button>
+
+</div>
+
+<div id="juego">
+
+<div class="panel">
+
+<div id="timer">20:00</div>
+
+<div class="monedas">
+🪙 <span id="coins">0</span>
+</div>
+
+</div>
+
+<div class="progress">
+<div id="barra"></div>
+</div>
+
+<div class="personaje">
+🤖
+</div>
+
+<h2 id="pregunta"></h2>
+
+<div id="opciones"></div>
+
+<button onclick="siguiente()">Responder</button>
+
+</div>
+
+<div id="final">
+
+<h1>🏆 ¡Juego terminado!</h1>
+
+<h2 id="resultado"></h2>
+
+<p>Monedas ganadas:</p>
+
+<h2 id="monedasFinal"></h2>
+
+<button onclick="location.reload()">Jugar otra vez</button>
+
+</div>
+
+<audio id="correcto" src="https://cdn.pixabay.com/audio/2022/03/15/audio_3f33e7c0c3.mp3"></audio>
+<audio id="error" src="https://cdn.pixabay.com/audio/2022/03/15/audio_1f9c91f9c7.mp3"></audio>
+
+<script src="game.js"></script>
+
+</body>
+</html>
